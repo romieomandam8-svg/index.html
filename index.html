@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Private Access</title>
+<link rel="stylesheet" href="style/style.css">
+</head>
+
+<body class="shake" id="pageBody">
+
+<div class="container" id="noticeBox">
+  <h3>Trigger Notice</h3>
+  <p>
+    The following content may cause
+    emotional impact.
+    Please proceed with caution.
+  </p>
+  <button onclick="stopShake()">Continue</button>
+</div>
+
+<div class="container hidden" id="loginBox">
+  <h3>Restricted Access</h3>
+  <input 
+  type="text" 
+  id="username" 
+  name="username"
+  placeholder="Enter your name..."
+  autocomplete="off"
+  required
+  maxlength="20"
+  spellcheck="false"
+/>
+  <br>
+  <button onclick="validateUser()">Proceed</button>
+</div>
+
+<div class="container hidden" id="mainBox">
+  <h2>Good Day, Sadia.</h2>
+  <div class="big-heart">❤️</div>
+  <p id="message"></p>
+
+  <h3>Select Images to Display on Card</h3>
+  <input type="file" id="imageInput" multiple accept="image/*">
+</div>
+
+<script src="romie/romie.js"></script>
+</body>
+</html>
